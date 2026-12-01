@@ -6,7 +6,7 @@ set $term foot
 set $menu wofi --show drun
 
 font pango:Geist 11
-output * bg /usr/share/backgrounds/origin/wallpaper.jpg fill
+output * bg /usr/share/backgrounds/origin/background.png fill
 
 default_border pixel 2
 gaps inner 8

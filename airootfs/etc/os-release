@@ -1,0 +1,7 @@
+NAME="Origin OS"
+PRETTY_NAME="Origin OS"
+ID=origin
+ID_LIKE=arch
+BUILD_ID=rolling
+HOME_URL="https://github.com/dutchiebiggie/origin-iso"
+LOGO=origin-logo

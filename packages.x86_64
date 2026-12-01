@@ -8,6 +8,7 @@ bcachefs-tools
 bind
 bolt
 brltty
+brightnessctl
 broadcom-wl-dkms
 btrfs-progs
 clonezilla
